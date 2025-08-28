@@ -9,7 +9,7 @@ sidebar:
 
     # Profile information
     name: SANTIAGO RAYO 
-    tagline: Full Stack Developer
+    tagline: INGENIERO DE SISTEMAS
     avatar: profile.png  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
     # Sidebar links
@@ -64,11 +64,11 @@ career-profile:
       Donec quam felis, ultricies nec, pellentesque eu.
       Second paragraph if required.
 education:
-    title: Education
+    title: INGENIERO DE SISTEMAS 
     info:
       - degree: MSc in Computer Science
-        university: University of London
-        time: 2011 - 2012
+        university: PONTIFICIA UNIVERSIDAD JAVERIANA 
+        time: 2024 - 2027
         details: |
           Describe your study here lorem ipsum dolor sit amet, consectetuer
           adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
